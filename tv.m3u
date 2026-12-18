@@ -1,21 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="东森超视" delay="25",东森超视
+#EXTINF:-1 tvg-name="东森超视" delay="26",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-name="TVB翡翠台" delay="309",TVB翡翠台
-http://r.jdshipin.com/62WM7
-#EXTINF:-1 tvg-name="广东体育2" delay="402",广东体育2
-http://183.11.239.36:808/hls/2/index.m3u8
-#EXTINF:-1 tvg-name="逃学威龙2" delay="497",逃学威龙2
+#EXTINF:-1 tvg-name="逃学威龙2" delay="265",逃学威龙2
 https://alimov2.a.kwimgs.com/upic/2021/12/28/16/BMjAyMTEyMjgxNjUxMzhfNDAzMDAxOTlfNjM2ODQ1ODYxNzhfMF8z_b_Ba5bdfedb34d432e906dbc401975d5387.mp4
-#EXTINF:-1 tvg-name="浙江少儿" delay="557",浙江少儿
+#EXTINF:-1 tvg-name="广东体育2" delay="378",广东体育2
+http://183.11.239.36:808/hls/2/index.m3u8
+#EXTINF:-1 tvg-name="CCTV2财经" delay="456",CCTV2财经
+http://tpc.x3322.net:9901/tsfile/live/0002_1.m3u8
+#EXTINF:-1 tvg-name="CCTV14少儿" delay="477",CCTV14少儿
+http://tpc.x3322.net:9901/tsfile/live/0014_1.m3u8
+#EXTINF:-1 tvg-name="CCTV10科教" delay="486",CCTV10科教
+http://tpc.x3322.net:9901/tsfile/live/0010_1.m3u8
+#EXTINF:-1 tvg-name="CCTV12社会与法" delay="502",CCTV12社会与法
+http://tpc.x3322.net:9901/tsfile/live/0012_1.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" delay="540",浙江少儿
 http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江少儿" delay="722",浙江少儿
+#EXTINF:-1 tvg-name="TVB翡翠台" delay="559",TVB翡翠台
+http://r.jdshipin.com/62WM7
+#EXTINF:-1 tvg-name="浙江少儿" delay="584",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
-#EXTINF:-1 tvg-name="浙江少儿" delay="749",浙江少儿
-https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
-#EXTINF:-1 tvg-name="莲花卫视" delay="794",莲花卫视
-http://8.138.7.223/tv/lotustv.m3u8
-#EXTINF:-1 tvg-name="Now新闻" delay="834",Now新闻
+#EXTINF:-1 tvg-name="Now新闻" delay="626",Now新闻
 http://cdn.163189.xyz/163189/now
-#EXTINF:-1 tvg-name="浙江少儿" delay="932",浙江少儿
+#EXTINF:-1 tvg-name="浙江少儿" delay="713",浙江少儿
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" delay="746",浙江少儿
+http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
+#EXTINF:-1 tvg-name="莲花卫视" delay="763",莲花卫视
+http://8.138.7.223/tv/lotustv.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" delay="898",浙江少儿
 http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?fbl=
